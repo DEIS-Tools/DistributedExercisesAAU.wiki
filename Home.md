@@ -1,9 +1,9 @@
 # Frequently Asked Questions
+Please contact the owners of this repository to update this list if some other operating systems are having trouble installing the framework or have other questions you would like to be added.
 
 ## How do i install the framework?
 There are a few requirements based on your platform, a suggestion would be to refer to the installation steps for Python3.10 for your operating system first before installing this framework. Some steps for specific operating systems will be specified below
 
-Please contact the owners of this repository to update this list if some other operating systems are having trouble installing the framework.
 
 The framework has been tested in Arch Linux, Ubuntu and Windows 10. The installation steps vary for Ubuntu, while installing python regularly should work fine for Arch Linux and Windows.
 ### Ubuntu
