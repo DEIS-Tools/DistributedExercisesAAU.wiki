@@ -14,3 +14,15 @@ sudo apt-get install python3.10-dev
 sudo apt-get install python3.10-venv 
 python3.10 -m venv ds
 source ds/bin/activate
+```
+
+## What are the keybindings for the framework?
+```
+*   Shift: Step once through a message
+*   f:     Fast forward through messages while the key is held
+*   enter: kill the stepper daemon and finish the execution
+*   tab:   Show the queue of messages to be transmitted
+*   s:     Pick the next message to be received*
+*   e:     Toggle between which emulator the execution should use for the rest of the execution
+```
+*Note: The pick command will let all devices waiting to transmit their messages finish and reach the dequeue method before receiving the desired message
