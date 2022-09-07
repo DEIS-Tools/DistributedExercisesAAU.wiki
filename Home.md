@@ -22,4 +22,3 @@ source ds/bin/activate
 *   f:     Fast forward through messages while the key is held
 *   enter: kill the stepper daemon and finish the execution
 ```
-*Note: The pick command will let all devices waiting to transmit their messages finish and reach the dequeue method before receiving the desired message
