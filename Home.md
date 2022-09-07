@@ -10,6 +10,7 @@ The framework has been tested in Arch Linux, Ubuntu and Windows 10. The installa
 Due to the framework requiring pyton3.10, you will need to install a new repository for apt, the following proceedure will add this repository to your package manager:
 ```bash
 sudo add-apt-repository ppa:deadsnakes/ppa
+sudo apt-get update
 sudo apt-get install python3.10-dev
 sudo apt-get install python3.10-venv 
 python3.10 -m venv ds
